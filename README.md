@@ -1,29 +1,90 @@
+![Shakti Forwarders website on desktop and mobile](docs/banner.jpg)
+
 # Shakti Forwarders website
 
-Plain HTML, CSS and JavaScript. No build step: open `index.html`, or upload the
-contents of this folder to the web root (`public_html` on Hostinger).
+The website of **Shakti Forwarders Pvt. Ltd.**, custom clearing, forwarding and
+shipping agents in Mumbai and Kandla Mundra, India.
 
-## Structure
+**Website:** [shaktiforwarders.com](https://shaktiforwarders.com)
 
-    index.html, pages/          Page content. URLs match the original site.
-    css/base.css                Fonts, colours, reset
-    css/layout.css              Header and footer
-    css/components.css          Page banner, buttons, tagline band, services grid
-    css/pages/                  Styles for one page type each
-    js/config.js                Company details, menu, services list
-    js/components.js            <site-header> <site-footer> <tagline-band> <services-grid>
-    js/main.js                  Menu, header scroll behaviour, animations
-    js/pages/                   Home slider, contact form
-    assets/                     Fonts, images and icons (favicon.ico sits in the root)
+> [!IMPORTANT]
+> This is a real business, not a demo or template. The company name, logo, people,
+> phone numbers, emails, addresses, licence numbers and client names are real.
+> Please don't copy them, use them as sample data, or contact anyone listed for
+> anything other than genuine business enquiries.
+
+## Features
+
+- 13 responsive pages: home, about, clients, contact, services and eight service pages
+- Header, footer, tagline and services grid defined once and shared by every page
+- Company details, menu and services list edited in a single file
+- Hero slider and scroll animations that respect the visitor's reduced-motion setting
+- Contact form that opens the visitor's email app with the enquiry filled in
+
+## Screenshots
+
+| Home | Service page |
+| --- | --- |
+| ![Home page](docs/home-desktop.jpg) | ![Sea Freight page](docs/service-desktop.jpg) |
+
+| Clients | Contact |
+| --- | --- |
+| ![Clients page](docs/clients-desktop.jpg) | ![Contact page](docs/contact-desktop.jpg) |
+
+| Home on mobile | About on mobile | Contact on mobile |
+| --- | --- | --- |
+| ![Home page on a phone](docs/home-mobile.jpg) | ![About page on a phone](docs/about-mobile.jpg) | ![Contact page on a phone](docs/contact-mobile.jpg) |
+
+## Built with
+
+HTML, CSS and JavaScript, with no framework and no build step.
+[GSAP](https://gsap.com), [Swiper](https://swiperjs.com) and
+[Remix Icon](https://remixicon.com) load from public CDNs.
+
+## Run it locally
+
+```bash
+git clone https://github.com/aman0-007/shaktiforwarders.git
+```
+
+Then open `index.html` in a browser.
+
+## Project structure
+
+```text
+index.html              Home page
+pages/                  About, clients, contact, services
+pages/services/         One page per service
+css/base.css            Fonts, colours, reset
+css/layout.css          Header and footer
+css/components.css      Page banner, buttons, tagline band, services grid
+css/pages/              Styles for one page type each
+js/config.js            Company details, menu, services list
+js/components.js        <site-header> <site-footer> <tagline-band> <services-grid>
+js/main.js              Menu, header scroll behaviour, animations
+js/pages/               Home slider, contact form
+assets/                 Fonts, images and icons
+docs/                   Images for this README (not part of the website)
+```
 
 ## Common changes
 
-- **Phone, email, footer addresses, licences, social links:** `js/config.js`.
-  The contact page's address block is in `pages/contact.html`.
-- **Colours and fonts:** the variables at the top of `css/base.css`.
-- **New service:** copy a file in `pages/services/`, edit its content, then add it
-  to `services` in `js/config.js`. Give it an `icon` and `summary` to show it in the grid.
-- **Contact form:** it opens the visitor's email app. To send directly, replace
-  `openEmail()` in `js/pages/contact.js` with a request to a form service.
+| To change | Edit |
+| --- | --- |
+| Phone, email, footer addresses, licences, social links | `js/config.js` |
+| Address block on the contact page | `pages/contact.html` |
+| Colours and fonts | Variables at the top of `css/base.css` |
+| Contact form delivery | `openEmail()` in `js/pages/contact.js` |
 
-GSAP, Swiper and Remix Icon load from public CDNs.
+**Adding a service:** copy a file in `pages/services/`, edit its content, then add it
+to `services` in `js/config.js`. Give it an `icon` and `summary` to show it in the grid.
+
+## Deployment
+
+Upload `index.html`, `favicon.ico`, `assets/`, `css/`, `js/` and `pages/` to the web
+root (`public_html` on Hostinger). The other files are only for this repository.
+
+## License
+
+All rights reserved. This code is public for viewing only and is not open source.
+See [LICENSE](LICENSE).
