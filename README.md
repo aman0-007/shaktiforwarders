@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/icons/favicon.svg" alt="Shakti Forwarders logo" width="120">
+<img src="assets/images/logo.jpg" alt="Shakti Forwarders Pvt. Ltd. logo" width="360">
 
 # Shakti Forwarders
 
