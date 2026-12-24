@@ -14,7 +14,7 @@ contents of this folder to the web root (`public_html` on Hostinger).
     js/components.js            <site-header> <site-footer> <tagline-band> <services-grid>
     js/main.js                  Menu, header scroll behaviour, animations
     js/pages/                   Home slider, contact form
-    assets/                     Fonts and images
+    assets/                     Fonts, images and icons (favicon.ico sits in the root)
 
 ## Common changes
 
