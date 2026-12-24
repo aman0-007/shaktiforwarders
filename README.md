@@ -5,7 +5,8 @@
 The website of **Shakti Forwarders Pvt. Ltd.**, custom clearing, forwarding and
 shipping agents in Mumbai and Kandla Mundra, India.
 
-**Website:** [shaktiforwarders.com](https://shaktiforwarders.com)
+**Website:** [aman0-007.github.io/shaktiforwarders](https://aman0-007.github.io/shaktiforwarders/)
+(original: [shaktiforwarders.com](https://shaktiforwarders.com))
 
 > [!IMPORTANT]
 > This is a real business, not a demo or template. The company name, logo, people,
