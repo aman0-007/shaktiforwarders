@@ -30,7 +30,7 @@
         if (!dropdown) return `<a ${attributes}>${label}</a>`;
         return `
             <div class="dropdown">
-                <a ${attributes}>${label}</a>
+                <a ${attributes}>${label}<i class="nav__chevron ri-arrow-down-s-line"></i></a>
                 <div class="dropdown__menu">
                     ${each(SITE.services, (s) => `<a href="${url(s.href)}">${s.name}</a>`)}
                 </div>
@@ -57,6 +57,9 @@
                     <img src="${url("assets/images/logo.jpg")}" alt="${SITE.company.name}">
                 </a>
                 <nav class="nav">${each(SITE.nav, navItem)}</nav>
+                <a class="navbar__call" href="tel:${SITE.phone.replace(/\s/g, "")}" aria-label="Call us">
+                    <i class="ri-phone-fill"></i>
+                </a>
                 <button class="navbar__toggle" type="button" aria-label="Toggle menu" aria-expanded="false">
                     <i class="ri-menu-line"></i>
                 </button>

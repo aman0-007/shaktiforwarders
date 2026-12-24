@@ -68,3 +68,28 @@
         gap: 32px;
     }
 }
+
+@media (max-width: 768px) {
+    .service-detail {
+        padding: 52px 5vw;
+    }
+
+    .service-detail__intro {
+        margin-bottom: 1.6em;
+        font-size: 1.1em;
+        text-align: left;
+    }
+
+    .service-detail__content {
+        gap: 26px;
+    }
+
+    .service-detail__text p {
+        font-size: 1.05em;
+    }
+
+    .service-detail__text .btn {
+        display: block;
+        margin-top: 1.5em;
+    }
+}

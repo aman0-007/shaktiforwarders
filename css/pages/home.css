@@ -148,40 +148,106 @@
     }
 }
 
+/* On phones the photo sits above the text rather than behind it. */
 @media (max-width: 768px) {
     .hero {
-        height: 70vh;
-        min-height: 440px;
+        --photo-height: 270px;
+        height: auto;
+        min-height: 0;
+        max-height: none;
+        background: var(--color-navy);
+    }
+
+    .hero__slider {
+        bottom: auto;
+        height: var(--photo-height);
+    }
+
+    .hero__slide {
+        filter: brightness(1.45); /* the source photos are very dark */
+    }
+
+    .hero__slide--1 {
+        background-position: 36% center;
+    }
+
+    .hero__slide--2 {
+        background-position: 72% center;
+    }
+
+    .hero .swiper-pagination {
+        bottom: 26px;
     }
 
     .hero__overlay {
-        background: #07144e99;
+        position: relative;
+        padding-top: var(--photo-height);
+        background: linear-gradient(180deg,
+            transparent calc(var(--photo-height) - 110px),
+            var(--color-navy) var(--photo-height));
     }
 
     .hero__caption {
-        padding: 0 5vw;
+        max-width: none;
+        padding: 4px 5vw 40px;
     }
 
     .hero__caption h1 {
-        font-size: 2.7em;
+        font-size: min(2.6em, 10.5vw);
+        text-wrap: balance;
     }
 
     .hero__caption p {
-        font-size: 1.05em;
+        margin-top: 0.7em;
+        font-size: 1.1em;
+    }
+
+    .hero__actions {
+        gap: 12px;
+        width: 100%;
+        margin-top: 1.6em;
+    }
+
+    .hero__actions .btn {
+        flex: 1;
+        padding-inline: 10px;
+        white-space: nowrap;
     }
 
     .welcome {
-        gap: 40px;
-        padding: 60px 5vw;
+        gap: 32px;
+        padding: 52px 5vw;
     }
 
     .welcome__text h2 {
-        font-size: 2.2em;
+        font-size: 2em;
+    }
+
+    .welcome__text p {
+        font-size: 1.05em;
+    }
+
+    .freight-card img {
+        aspect-ratio: 16 / 9;
     }
 }
 
 @media (max-width: 560px) {
+    /* Both slide captions take the same space, so the page doesn't jump. */
+    .hero__caption h1 {
+        min-height: 2.1em;
+    }
+
+    .hero__caption p {
+        min-height: 3.2em;
+    }
+
+    .welcome__text .btn {
+        display: block;
+    }
+
     .welcome__cards {
         grid-template-columns: 1fr;
+        gap: 18px;
     }
 }

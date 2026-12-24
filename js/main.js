@@ -2,11 +2,12 @@
 (() => {
     /* ---------- Header hides on scroll down, returns on scroll up ---------- */
 
+    const nav = document.querySelector(".nav");
     let lastScroll = 0;
 
     window.addEventListener("scroll", () => {
         const current = Math.max(window.scrollY, 0);
-        if (current === lastScroll) return;
+        if (current === lastScroll || nav.classList.contains("is-open")) return;
 
         document.body.classList.toggle("scroll-down", current > lastScroll);
         document.body.classList.toggle("scroll-up", current > 0 && current < lastScroll);
@@ -15,7 +16,6 @@
 
     /* ---------- Mobile menu and services dropdown ---------- */
 
-    const nav = document.querySelector(".nav");
     const toggle = document.querySelector(".navbar__toggle");
     const dropdown = document.querySelector(".dropdown");
     const tapToOpen = window.matchMedia("(hover: none), (max-width: 768px)");
@@ -69,7 +69,7 @@
         const caption = banner.querySelector(".hero__caption, .page-hero__inner");
 
         gsap.from(".navbar__logo", { y: "-10%", opacity: 0, duration: 1 });
-        gsap.from(".nav__link", { y: "-100%", opacity: 0, duration: 1, stagger: 0.08 });
+        if (!tapToOpen.matches) gsap.from(".nav__link", { y: "-100%", opacity: 0, duration: 1, stagger: 0.08 });
         gsap.from(caption.children, { y: 40, opacity: 0, duration: 0.8, stagger: 0.15 });
 
         // Gentle parallax while the banner scrolls away.

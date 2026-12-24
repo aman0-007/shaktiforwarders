@@ -74,3 +74,27 @@
         height: 110px;
     }
 }
+
+@media (max-width: 768px) {
+    .clients {
+        padding: 52px 5vw;
+    }
+
+    .clients__list > p {
+        font-size: 1.35em;
+    }
+
+    .clients__list ul {
+        gap: 12px 16px;
+    }
+
+    .clients__list li {
+        line-height: 1.4;
+    }
+}
+
+@media (max-width: 480px) {
+    .clients__logos {
+        gap: 12px;
+    }
+}

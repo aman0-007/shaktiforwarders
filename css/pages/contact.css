@@ -118,11 +118,29 @@
 
 @media (max-width: 768px) {
     .contact {
-        padding: 60px 5vw;
+        padding: 52px 5vw;
     }
 
     .contact__details,
     .contact__form {
-        padding: 28px 22px;
+        padding: 26px 20px;
+    }
+
+    .contact__grid {
+        gap: 18px;
+    }
+
+    .contact__details p {
+        margin-bottom: 2px;
+    }
+
+    .contact__details a {
+        display: inline-block;
+        padding: 9px 0;
+        margin: -5px 0;
+    }
+
+    .contact__actions .btn {
+        flex: 1;
     }
 }
