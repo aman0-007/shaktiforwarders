@@ -81,8 +81,13 @@ to `services` in `js/config.js`. Give it an `icon` and `summary` to show it in t
 
 ## Deployment
 
-Upload `index.html`, `favicon.ico`, `assets/`, `css/`, `js/` and `pages/` to the web
-root (`public_html` on Hostinger). The other files are only for this repository.
+Upload `index.html`, `favicon.ico`, `robots.txt`, `sitemap.xml`, `assets/`, `css/`, `js/`
+and `pages/` to the web root (`public_html` on Hostinger). The other files are only for
+this repository.
+
+When adding a page, copy the `<title>`, description, canonical and `og:` tags, update them,
+and add its address to `sitemap.xml`. The company details Google reads are in the
+`application/ld+json` block in `index.html`.
 
 ## License
 
