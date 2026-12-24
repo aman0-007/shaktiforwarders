@@ -57,9 +57,6 @@
                     <img src="${url("assets/images/logo.jpg")}" alt="${SITE.company.name}">
                 </a>
                 <nav class="nav">${each(SITE.nav, navItem)}</nav>
-                <a class="navbar__call" href="tel:${SITE.phone.replace(/\s/g, "")}" aria-label="Call us">
-                    <i class="ri-phone-fill"></i>
-                </a>
                 <button class="navbar__toggle" type="button" aria-label="Toggle menu" aria-expanded="false">
                     <i class="ri-menu-line"></i>
                 </button>
