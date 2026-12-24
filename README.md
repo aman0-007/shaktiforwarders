@@ -1,12 +1,22 @@
+<div align="center">
+
+<img src="assets/icons/favicon.svg" alt="Shakti Forwarders logo" width="120">
+
+# Shakti Forwarders
+
+**Cost effective, secure and timely shipping solutions**
+
+A fast, responsive website for a custom clearing and freight forwarding company in Mumbai and Kandla Mundra, India.
+
+[![Deployment status](https://github.com/aman0-007/shaktiforwarders/actions/workflows/pages/pages-build-deployment/badge.svg)](https://github.com/aman0-007/shaktiforwarders/actions/workflows/pages/pages-build-deployment)
+[![License: all rights reserved](https://img.shields.io/badge/license-all%20rights%20reserved-red)](LICENSE)
+
+**[View the live site](https://aman0-007.github.io/shaktiforwarders/)**<br>
+The company's own domain is [shaktiforwarders.com](https://shaktiforwarders.com)
+
 ![Shakti Forwarders website on desktop and mobile](docs/banner.jpg)
 
-# Shakti Forwarders website
-
-The website of **Shakti Forwarders Pvt. Ltd.**, custom clearing, forwarding and
-shipping agents in Mumbai and Kandla Mundra, India.
-
-**Website:** [aman0-007.github.io/shaktiforwarders](https://aman0-007.github.io/shaktiforwarders/)
-(original: [shaktiforwarders.com](https://shaktiforwarders.com))
+</div>
 
 > [!IMPORTANT]
 > This is a real business, not a demo or template. The company name, logo, people,
