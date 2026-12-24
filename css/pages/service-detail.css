@@ -1,0 +1,70 @@
+/* Shared by all eight pages in pages/services/. */
+
+.service-detail {
+    padding: 90px 7vw;
+    background: var(--color-white);
+}
+
+.service-detail__intro {
+    max-width: 800px;
+    margin: 0 auto 3em;
+    font-size: 1.2em;
+    line-height: 1.7;
+    text-align: center;
+}
+
+.service-detail__content {
+    display: grid;
+    grid-template-columns: 1.1fr 1fr;
+    align-items: center;
+    gap: 56px;
+    max-width: 1240px;
+    margin: 0 auto;
+}
+
+.service-detail__content img {
+    width: 100%;
+    border-radius: var(--radius);
+}
+
+.service-detail__text p {
+    margin-bottom: 1em;
+    font-size: 1.1em;
+    line-height: 1.7;
+}
+
+.service-detail__text ul {
+    list-style: none;
+}
+
+.service-detail__text li {
+    position: relative;
+    margin-bottom: 0.8em;
+    padding-left: 1.8em;
+    font-size: 1.05em;
+    line-height: 1.5;
+}
+
+/* Tick from the Remix Icon font */
+.service-detail__text li::before {
+    content: "\eb7b";
+    position: absolute;
+    left: 0;
+    font-family: remixicon;
+    color: var(--color-red);
+}
+
+.service-detail__text .btn {
+    margin-top: 0.8em;
+}
+
+@media (max-width: 1000px) {
+    .service-detail {
+        padding: 60px 5vw;
+    }
+
+    .service-detail__content {
+        grid-template-columns: 1fr;
+        gap: 32px;
+    }
+}

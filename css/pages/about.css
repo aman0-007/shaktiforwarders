@@ -1,0 +1,44 @@
+.who-we-are {
+    padding: 90px 7vw;
+    background: var(--color-white);
+}
+
+.who-we-are__intro {
+    max-width: 800px;
+    margin: 0 auto 3em;
+    font-size: 1.2em;
+    line-height: 1.7;
+    text-align: center;
+}
+
+.who-we-are__content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 56px;
+    max-width: 1240px;
+    margin: 0 auto;
+}
+
+.who-we-are__content img {
+    width: 100%;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow-hover);
+}
+
+.who-we-are__text p {
+    margin-bottom: 1em;
+    font-size: 1.1em;
+    line-height: 1.8;
+}
+
+@media (max-width: 900px) {
+    .who-we-are {
+        padding: 60px 5vw;
+    }
+
+    .who-we-are__content {
+        grid-template-columns: 1fr;
+        gap: 32px;
+    }
+}

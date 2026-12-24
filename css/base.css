@@ -1,0 +1,79 @@
+/* Fonts, design tokens and reset. Loaded first on every page. */
+
+@font-face {
+    font-family: "Freight Big Pro";
+    src: url("../assets/fonts/freight-big-pro-semibold.otf") format("opentype");
+    font-weight: 400 700;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Gilroy";
+    src: url("../assets/fonts/gilroy-regular.ttf") format("truetype");
+    font-display: swap;
+}
+
+:root {
+    --font-heading: "Freight Big Pro", Georgia, serif;
+    --font-body: "Gilroy", Arial, sans-serif;
+
+    --color-navy: #07144e;
+    --color-navy-dark: #050c2a;
+    --color-red: #e63946;
+    --color-gold: #f4a261;
+    --color-white: #fff;
+    --color-surface: #f4f6fb;
+    --color-border: #dfe4f0;
+    --color-text: #333a4d;
+    --color-text-muted: #c3cae0; /* on navy */
+
+    --radius: 12px;
+    --shadow: 0 6px 24px rgba(7, 20, 78, 0.08);
+    --shadow-hover: 0 16px 40px rgba(7, 20, 78, 0.16);
+
+    --header-height: 138px;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+html,
+body {
+    height: 100%;
+    width: 100%;
+    background-color: var(--color-surface);
+    color: var(--color-text);
+    font-family: var(--font-body);
+}
+
+body {
+    position: relative;
+}
+
+a:focus-visible,
+button:focus-visible {
+    outline: 3px solid var(--color-gold);
+    outline-offset: 3px;
+}
+
+/* Custom elements are inline by default. */
+site-header,
+site-footer,
+tagline-band,
+services-grid {
+    display: block;
+}
+
+@media (max-width: 768px) {
+    :root {
+        --header-height: 58px;
+    }
+}
